@@ -13,7 +13,7 @@ class MyAlignWidget extends StatefulWidget {
 
 class _MyAlignWidgetState extends State<MyAlignWidget> {
   int _currentIndex = 0;
-  List<Curve> _curveList = [
+  final List<Curve> _curveList = [
     Curves.easeIn,
     Curves.easeIn,
     Curves.easeOut,
@@ -24,14 +24,14 @@ class _MyAlignWidgetState extends State<MyAlignWidget> {
     Curves.easeIn,
     Curves.easeOut,
   ];
-  List<double> _topList = [0, 500, 250, 500, 375, 500, 440, 500];
-  List<double> _leftList = [0, 100, 175, 235, 275, 305, 325, 340];
+  final List<double> _topList = [0, 500, 250, 500, 375, 500, 440, 500];
+  final List<double> _leftList = [0, 100, 175, 235, 275, 305, 325, 340];
 
-  Tween<double> _topTween = Tween<double>(begin: 0, end: 500);
+  final Tween<double> _topTween = Tween<double>(begin: 0, end: 500);
 
   @override
   void initState() {
-    Timer.periodic(Duration(milliseconds: 200), (timer) {
+    Timer.periodic(const Duration(milliseconds: 200), (timer) {
       if (_currentIndex == _topList.length - 1) {
         timer.cancel();
         return;
@@ -93,14 +93,14 @@ class _MyAlignWidgetState extends State<MyAlignWidget> {
               //   child: Container(width: 100, height: 100, color: Colors.blue),
               // ),
               AnimatedPositioned(
-                duration: Duration(milliseconds: 200),
+                duration: const Duration(milliseconds: 200),
                 top: _topList[_currentIndex],
                 left: _leftList[_currentIndex],
                 curve: _curveList[_currentIndex],
                 child: Container(
                   width: 100,
                   height: 100,
-                  decoration: BoxDecoration(
+                  decoration: const BoxDecoration(
                     shape: BoxShape.circle,
                     color: Colors.green,
                   ),

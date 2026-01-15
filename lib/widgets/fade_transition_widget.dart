@@ -18,7 +18,7 @@ class _MyFadeTransitionWidgetState extends State<MyFadeTransitionWidget>
   @override
   void initState() {
     _animationController = AnimationController(
-      duration: Duration(milliseconds: 1000),
+      duration: const Duration(milliseconds: 1000),
       vsync: this,
     );
 
@@ -57,11 +57,7 @@ class _MyFadeTransitionWidgetState extends State<MyFadeTransitionWidget>
   Widget build(BuildContext context) {
     print('MyFadeTransitionWidget build: ${widget.color}');
 
-    return
-    // caffold(
-    //   appBar: AppBar(title: Text('My Fade Transition Widget')),
-    //   body:
-    Center(
+    return Center(
       child: AlignTransition(
         alignment: _alignmentAnimation,
         child: RotationTransition(

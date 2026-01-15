@@ -19,14 +19,14 @@ class _MyTodoItemState extends State<MyTodoItem> {
       color: _isDone ? Colors.green : Colors.red,
       child: Row(
         children: [
-          Text('Todo Item'),
+          const Text('Todo Item'),
           IconButton(
             onPressed: () {
               setState(() {
                 _isDone = !_isDone;
               });
             },
-            icon: Icon(Icons.check),
+            icon: const Icon(Icons.check),
           ),
         ],
       ),
@@ -57,7 +57,7 @@ class _MyHomePageState extends State<MyHomePage>
   int _counter = 0;
   Color _color1 = Colors.red;
   Color _color2 = Colors.blue;
-  Duration _duration = const Duration(milliseconds: 1000);
+  final Duration _duration = const Duration(milliseconds: 1000);
   double _width = 100;
   double _height = 100;
   BorderRadius _borderRadius = BorderRadius.circular(16);
@@ -165,8 +165,8 @@ class _MyHomePageState extends State<MyHomePage>
                   ),
                   width: _width,
                   height: _height,
-                  padding: EdgeInsets.symmetric(horizontal: 8, vertical: 4),
-                  child: Text('Button 1'),
+                  padding: const EdgeInsets.symmetric(horizontal: 8, vertical: 4),
+                  child: const Text('Button 1'),
                 ),
                 AnimatedContainer(
                   curve: Curves.bounceOut,
@@ -177,8 +177,8 @@ class _MyHomePageState extends State<MyHomePage>
                   ),
                   width: _width,
                   height: _height,
-                  padding: EdgeInsets.symmetric(horizontal: 8, vertical: 4),
-                  child: Text('Button 1'),
+                  padding: const EdgeInsets.symmetric(horizontal: 8, vertical: 4),
+                  child: const Text('Button 1'),
                 ),
                 AnimatedContainer(
                   duration: _duration,
@@ -188,8 +188,8 @@ class _MyHomePageState extends State<MyHomePage>
                   ),
                   width: _width,
                   height: _height,
-                  padding: EdgeInsets.symmetric(horizontal: 8, vertical: 4),
-                  child: Text('Button 1'),
+                  padding: const EdgeInsets.symmetric(horizontal: 8, vertical: 4),
+                  child: const Text('Button 1'),
                 ),
                 AnimatedContainer(
                   duration: _duration,
@@ -197,8 +197,8 @@ class _MyHomePageState extends State<MyHomePage>
                     color: _color2,
                     borderRadius: BorderRadius.circular(16),
                   ),
-                  padding: EdgeInsets.symmetric(horizontal: 8, vertical: 4),
-                  child: Text('Button 1'),
+                  padding: const EdgeInsets.symmetric(horizontal: 8, vertical: 4),
+                  child: const Text('Button 1'),
                 ),
                 AnimatedContainer(
                   duration: _duration,
@@ -206,8 +206,8 @@ class _MyHomePageState extends State<MyHomePage>
                     color: _color1,
                     borderRadius: BorderRadius.circular(16),
                   ),
-                  padding: EdgeInsets.symmetric(horizontal: 8, vertical: 4),
-                  child: Text('Button 1'),
+                  padding: const EdgeInsets.symmetric(horizontal: 8, vertical: 4),
+                  child: const Text('Button 1'),
                 ),
                 AnimatedContainer(
                   duration: _duration,
@@ -215,8 +215,8 @@ class _MyHomePageState extends State<MyHomePage>
                     color: _color2,
                     borderRadius: BorderRadius.circular(16),
                   ),
-                  padding: EdgeInsets.symmetric(horizontal: 8, vertical: 4),
-                  child: Text('Button 1'),
+                  padding: const EdgeInsets.symmetric(horizontal: 8, vertical: 4),
+                  child: const Text('Button 1'),
                 ),
                 AnimatedContainer(
                   duration: _duration,
@@ -224,8 +224,8 @@ class _MyHomePageState extends State<MyHomePage>
                     color: _color1,
                     borderRadius: BorderRadius.circular(16),
                   ),
-                  padding: EdgeInsets.symmetric(horizontal: 8, vertical: 4),
-                  child: Text('Button 1'),
+                  padding: const EdgeInsets.symmetric(horizontal: 8, vertical: 4),
+                  child: const Text('Button 1'),
                 ),
                 AnimatedContainer(
                   duration: _duration,
@@ -233,8 +233,8 @@ class _MyHomePageState extends State<MyHomePage>
                     color: _color2,
                     borderRadius: BorderRadius.circular(16),
                   ),
-                  padding: EdgeInsets.symmetric(horizontal: 8, vertical: 4),
-                  child: Text('Button 1'),
+                  padding: const EdgeInsets.symmetric(horizontal: 8, vertical: 4),
+                  child: const Text('Button 1'),
                 ),
                 AnimatedContainer(
                   duration: _duration,
@@ -242,8 +242,8 @@ class _MyHomePageState extends State<MyHomePage>
                     color: _color1,
                     borderRadius: BorderRadius.circular(16),
                   ),
-                  padding: EdgeInsets.symmetric(horizontal: 8, vertical: 4),
-                  child: Text('Button 1'),
+                  padding: const EdgeInsets.symmetric(horizontal: 8, vertical: 4),
+                  child: const Text('Button 1'),
                 ),
                 AnimatedContainer(
                   duration: _duration,
@@ -251,8 +251,8 @@ class _MyHomePageState extends State<MyHomePage>
                     color: _color2,
                     borderRadius: BorderRadius.circular(16),
                   ),
-                  padding: EdgeInsets.symmetric(horizontal: 8, vertical: 4),
-                  child: Text('Button 1'),
+                  padding: const EdgeInsets.symmetric(horizontal: 8, vertical: 4),
+                  child: const Text('Button 1'),
                 ),
                 AnimatedContainer(
                   duration: _duration,
@@ -260,8 +260,8 @@ class _MyHomePageState extends State<MyHomePage>
                     color: _color1,
                     borderRadius: BorderRadius.circular(16),
                   ),
-                  padding: EdgeInsets.symmetric(horizontal: 8, vertical: 4),
-                  child: Text('Button 1'),
+                  padding: const EdgeInsets.symmetric(horizontal: 8, vertical: 4),
+                  child: const Text('Button 1'),
                 ),
                 AnimatedContainer(
                   duration: _duration,
@@ -269,8 +269,8 @@ class _MyHomePageState extends State<MyHomePage>
                     color: _color2,
                     borderRadius: BorderRadius.circular(16),
                   ),
-                  padding: EdgeInsets.symmetric(horizontal: 8, vertical: 4),
-                  child: Text('Button 1'),
+                  padding: const EdgeInsets.symmetric(horizontal: 8, vertical: 4),
+                  child: const Text('Button 1'),
                 ),
                 AnimatedContainer(
                   duration: _duration,
@@ -278,8 +278,8 @@ class _MyHomePageState extends State<MyHomePage>
                     color: _color1,
                     borderRadius: BorderRadius.circular(16),
                   ),
-                  padding: EdgeInsets.symmetric(horizontal: 8, vertical: 4),
-                  child: Text('Button 1'),
+                  padding: const EdgeInsets.symmetric(horizontal: 8, vertical: 4),
+                  child: const Text('Button 1'),
                 ),
                 AnimatedContainer(
                   duration: _duration,
@@ -287,8 +287,8 @@ class _MyHomePageState extends State<MyHomePage>
                     color: _color2,
                     borderRadius: BorderRadius.circular(16),
                   ),
-                  padding: EdgeInsets.symmetric(horizontal: 8, vertical: 4),
-                  child: Text('Button 1'),
+                  padding: const EdgeInsets.symmetric(horizontal: 8, vertical: 4),
+                  child: const Text('Button 1'),
                 ),
                 AnimatedContainer(
                   duration: _duration,
@@ -296,8 +296,8 @@ class _MyHomePageState extends State<MyHomePage>
                     color: _color1,
                     borderRadius: BorderRadius.circular(16),
                   ),
-                  padding: EdgeInsets.symmetric(horizontal: 8, vertical: 4),
-                  child: Text('Button 1'),
+                  padding: const EdgeInsets.symmetric(horizontal: 8, vertical: 4),
+                  child: const Text('Button 1'),
                 ),
                 AnimatedContainer(
                   duration: _duration,
@@ -305,8 +305,8 @@ class _MyHomePageState extends State<MyHomePage>
                     color: _color2,
                     borderRadius: BorderRadius.circular(16),
                   ),
-                  padding: EdgeInsets.symmetric(horizontal: 8, vertical: 4),
-                  child: Text('Button 1'),
+                  padding: const EdgeInsets.symmetric(horizontal: 8, vertical: 4),
+                  child: const Text('Button 1'),
                 ),
                 AnimatedContainer(
                   duration: _duration,
@@ -314,8 +314,8 @@ class _MyHomePageState extends State<MyHomePage>
                     color: _color1,
                     borderRadius: BorderRadius.circular(16),
                   ),
-                  padding: EdgeInsets.symmetric(horizontal: 8, vertical: 4),
-                  child: Text('Button 1'),
+                  padding: const EdgeInsets.symmetric(horizontal: 8, vertical: 4),
+                  child: const Text('Button 1'),
                 ),
                 AnimatedContainer(
                   duration: _duration,
@@ -323,8 +323,8 @@ class _MyHomePageState extends State<MyHomePage>
                     color: _color2,
                     borderRadius: BorderRadius.circular(16),
                   ),
-                  padding: EdgeInsets.symmetric(horizontal: 8, vertical: 4),
-                  child: Text('Button 1'),
+                  padding: const EdgeInsets.symmetric(horizontal: 8, vertical: 4),
+                  child: const Text('Button 1'),
                 ),
                 AnimatedContainer(
                   duration: _duration,
@@ -332,8 +332,8 @@ class _MyHomePageState extends State<MyHomePage>
                     color: _color1,
                     borderRadius: BorderRadius.circular(16),
                   ),
-                  padding: EdgeInsets.symmetric(horizontal: 8, vertical: 4),
-                  child: Text('Button 1'),
+                  padding: const EdgeInsets.symmetric(horizontal: 8, vertical: 4),
+                  child: const Text('Button 1'),
                 ),
                 AnimatedContainer(
                   duration: _duration,
@@ -341,8 +341,8 @@ class _MyHomePageState extends State<MyHomePage>
                     color: _color2,
                     borderRadius: BorderRadius.circular(16),
                   ),
-                  padding: EdgeInsets.symmetric(horizontal: 8, vertical: 4),
-                  child: Text('Button 1'),
+                  padding: const EdgeInsets.symmetric(horizontal: 8, vertical: 4),
+                  child: const Text('Button 1'),
                 ),
                 AnimatedContainer(
                   duration: _duration,
@@ -350,8 +350,8 @@ class _MyHomePageState extends State<MyHomePage>
                     color: _color1,
                     borderRadius: BorderRadius.circular(16),
                   ),
-                  padding: EdgeInsets.symmetric(horizontal: 8, vertical: 4),
-                  child: Text('Button 1'),
+                  padding: const EdgeInsets.symmetric(horizontal: 8, vertical: 4),
+                  child: const Text('Button 1'),
                 ),
                 AnimatedContainer(
                   duration: _duration,
@@ -359,8 +359,8 @@ class _MyHomePageState extends State<MyHomePage>
                     color: _color2,
                     borderRadius: BorderRadius.circular(16),
                   ),
-                  padding: EdgeInsets.symmetric(horizontal: 8, vertical: 4),
-                  child: Text('Button 1'),
+                  padding: const EdgeInsets.symmetric(horizontal: 8, vertical: 4),
+                  child: const Text('Button 1'),
                 ),
                 AnimatedContainer(
                   duration: _duration,
@@ -368,8 +368,8 @@ class _MyHomePageState extends State<MyHomePage>
                     color: _color1,
                     borderRadius: BorderRadius.circular(16),
                   ),
-                  padding: EdgeInsets.symmetric(horizontal: 8, vertical: 4),
-                  child: Text('Button 1'),
+                  padding: const EdgeInsets.symmetric(horizontal: 8, vertical: 4),
+                  child: const Text('Button 1'),
                 ),
                 AnimatedContainer(
                   duration: _duration,
@@ -377,8 +377,8 @@ class _MyHomePageState extends State<MyHomePage>
                     color: _color2,
                     borderRadius: BorderRadius.circular(16),
                   ),
-                  padding: EdgeInsets.symmetric(horizontal: 8, vertical: 4),
-                  child: Text('Button 1'),
+                  padding: const EdgeInsets.symmetric(horizontal: 8, vertical: 4),
+                  child: const Text('Button 1'),
                 ),
                 AnimatedContainer(
                   duration: _duration,
@@ -386,8 +386,8 @@ class _MyHomePageState extends State<MyHomePage>
                     color: _color1,
                     borderRadius: BorderRadius.circular(16),
                   ),
-                  padding: EdgeInsets.symmetric(horizontal: 8, vertical: 4),
-                  child: Text('Button 1'),
+                  padding: const EdgeInsets.symmetric(horizontal: 8, vertical: 4),
+                  child: const Text('Button 1'),
                 ),
                 AnimatedContainer(
                   duration: _duration,
@@ -395,8 +395,8 @@ class _MyHomePageState extends State<MyHomePage>
                     color: _color2,
                     borderRadius: BorderRadius.circular(16),
                   ),
-                  padding: EdgeInsets.symmetric(horizontal: 8, vertical: 4),
-                  child: Text('Button 1'),
+                  padding: const EdgeInsets.symmetric(horizontal: 8, vertical: 4),
+                  child: const Text('Button 1'),
                 ),
                 AnimatedContainer(
                   duration: _duration,
@@ -404,8 +404,8 @@ class _MyHomePageState extends State<MyHomePage>
                     color: _color1,
                     borderRadius: BorderRadius.circular(16),
                   ),
-                  padding: EdgeInsets.symmetric(horizontal: 8, vertical: 4),
-                  child: Text('Button 1'),
+                  padding: const EdgeInsets.symmetric(horizontal: 8, vertical: 4),
+                  child: const Text('Button 1'),
                 ),
                 AnimatedContainer(
                   duration: _duration,
@@ -413,14 +413,14 @@ class _MyHomePageState extends State<MyHomePage>
                     color: _color2,
                     borderRadius: BorderRadius.circular(16),
                   ),
-                  padding: EdgeInsets.symmetric(horizontal: 8, vertical: 4),
-                  child: Text('Button 1'),
+                  padding: const EdgeInsets.symmetric(horizontal: 8, vertical: 4),
+                  child: const Text('Button 1'),
                 ),
               ],
             ),
             ListView.builder(
               shrinkWrap: true,
-              physics: NeverScrollableScrollPhysics(),
+              physics: const NeverScrollableScrollPhysics(),
               itemCount: 100,
               itemBuilder: (context, index) {
                 return ListTile(title: Text('Item $index'));

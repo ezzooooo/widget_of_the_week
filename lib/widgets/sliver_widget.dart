@@ -22,7 +22,7 @@ class _MySliverAppBarWidgetState extends State<MySliverAppBarWidget> {
       body: CustomScrollView(
         scrollDirection: Axis.vertical,
         slivers: [
-          SliverAppBar(
+          const SliverAppBar(
             title: Text('My Sliver App Bar Widget'),
             floating: true,
             // pinned: true,
@@ -39,10 +39,10 @@ class _MySliverAppBarWidgetState extends State<MySliverAppBarWidget> {
               );
             },
           ),
-          SliverToBoxAdapter(child: SizedBox(height: 12)),
+          const SliverToBoxAdapter(child: SizedBox(height: 12)),
 
           SliverGrid.builder(
-            gridDelegate: SliverGridDelegateWithMaxCrossAxisExtent(
+            gridDelegate: const SliverGridDelegateWithMaxCrossAxisExtent(
               maxCrossAxisExtent: 150,
               // childAspectRatio: 9 / 16,
               crossAxisSpacing: 8,

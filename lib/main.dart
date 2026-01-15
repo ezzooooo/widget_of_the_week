@@ -1,23 +1,20 @@
 import 'package:flutter/material.dart';
+import 'package:widget_of_the_week/widgets/constrained_box_widget.dart';
 
-void main() {
+void main() async {
   runApp(const MyApp());
 }
 
-final ThemeData lightTheme = ThemeData();
-
-class MyApp extends StatelessWidget {
+class MyApp extends StatefulWidget {
   const MyApp({super.key});
 
   @override
+  State<MyApp> createState() => _MyAppState();
+}
+
+class _MyAppState extends State<MyApp> {
+  @override
   Widget build(BuildContext context) {
-    return MaterialApp(
-      title: 'Widget of the Week',
-      theme: ThemeData(
-        colorScheme: ColorScheme.fromSeed(seedColor: Colors.deepPurple),
-      ),
-      // Scaffold 없이 직접 위젯을 home에 배치
-      home: Placeholder(),
-    );
+    return const MaterialApp(home: MyConstrainedBoxWidget());
   }
 }

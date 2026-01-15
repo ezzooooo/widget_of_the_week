@@ -1,4 +1,3 @@
-import 'dart:collection';
 
 import 'package:flutter/material.dart';
 
@@ -20,8 +19,8 @@ class _MyFadeInImageWidgetState extends State<MyFadeInImageWidget> {
           placeholder: 'assets/images/test.json',
           bundle: DefaultAssetBundle.of(context),
           image: 'https://picsum.photos/300/300?v=${widget.index}',
-          fadeOutDuration: Duration(seconds: 2),
-          fadeInDuration: Duration(seconds: 5),
+          fadeOutDuration: const Duration(seconds: 2),
+          fadeInDuration: const Duration(seconds: 5),
         ),
       ),
     );

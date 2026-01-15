@@ -24,9 +24,9 @@ class _MyAbsorbPointerWidgetState extends State<MyAbsorbPointerWidget> {
               absorbing: _isAbsorbPointer,
               child: Column(
                 children: [
-                  IconButton(onPressed: _onPressed, icon: Icon(Icons.add)),
-                  IconButton(onPressed: _onPressed, icon: Icon(Icons.remove)),
-                  IconButton(onPressed: _onPressed, icon: Icon(Icons.refresh)),
+                  IconButton(onPressed: _onPressed, icon: const Icon(Icons.add)),
+                  IconButton(onPressed: _onPressed, icon: const Icon(Icons.remove)),
+                  IconButton(onPressed: _onPressed, icon: const Icon(Icons.refresh)),
                 ],
               ),
             ),
@@ -41,7 +41,7 @@ class _MyAbsorbPointerWidgetState extends State<MyAbsorbPointerWidget> {
             _isAbsorbPointer = !_isAbsorbPointer;
           });
         },
-        child: Icon(Icons.add),
+        child: const Icon(Icons.add),
       ),
     );
   }

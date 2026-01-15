@@ -11,10 +11,10 @@ class _MyBackDropFilterWidgetState extends State<MyBackDropFilterWidget> {
   @override
   Widget build(BuildContext context) {
     return Scaffold(
-      body: SafeArea(child: SizedBox(child: ChatMessage())),
+      body: const SafeArea(child: SizedBox(child: ChatMessage())),
       floatingActionButton: FloatingActionButton.large(
         onPressed: () {},
-        child: Icon(Icons.add),
+        child: const Icon(Icons.add),
       ),
     );
   }
@@ -41,7 +41,7 @@ class _ChatMessageState extends State<ChatMessage> {
       child: Stack(
         fit: StackFit.expand,
         children: [
-          SingleChildScrollView(
+          const SingleChildScrollView(
             child: Column(
               children: [
                 Text('asdf'),
@@ -62,7 +62,7 @@ class _ChatMessageState extends State<ChatMessage> {
               onPressed: () {
                 print('항상 떠있는 메세지');
               },
-              child: Text('항상 떠있는 메세지'),
+              child: const Text('항상 떠있는 메세지'),
             ),
           ),
         ],

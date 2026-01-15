@@ -13,16 +13,16 @@ class _MyTableWidgetState extends State<MyTableWidget> {
     return Scaffold(
       body: Table(
         columnWidths: {
-          0: FixedColumnWidth(40),
-          1: FixedColumnWidth(60),
-          2: FixedColumnWidth(60),
+          0: const FixedColumnWidth(40),
+          1: const FixedColumnWidth(60),
+          2: const FixedColumnWidth(60),
         },
-        defaultColumnWidth: IntrinsicColumnWidth(),
+        defaultColumnWidth: const IntrinsicColumnWidth(),
         defaultVerticalAlignment: TableCellVerticalAlignment.middle,
         border: TableBorder.all(color: Colors.black),
         children: [
-          TableRow(children: [Text('순번'), Text('이름'), Text('나이')]),
-          TableRow(children: [Text('1'), Text('홍길동'), SizedBox()]),
+          const TableRow(children: [Text('순번'), Text('이름'), Text('나이')]),
+          const TableRow(children: [Text('1'), Text('홍길동'), SizedBox()]),
         ],
       ),
     );

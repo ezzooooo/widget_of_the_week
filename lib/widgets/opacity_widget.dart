@@ -13,7 +13,7 @@ class _MyOpcacityPageState extends State<MyOpcacityPage> {
   @override
   void initState() {
     super.initState();
-    Future.delayed(Duration(seconds: 1), () {
+    Future.delayed(const Duration(seconds: 1), () {
       setState(() {
         _opacity = 0.0;
       });
@@ -23,13 +23,13 @@ class _MyOpcacityPageState extends State<MyOpcacityPage> {
   @override
   Widget build(BuildContext context) {
     return Scaffold(
-      appBar: AppBar(title: Text('My Stateful Widget')),
+      appBar: AppBar(title: const Text('My Stateful Widget')),
       body: Stack(
         children: [
           AnimatedOpacity(
             opacity: 1 - _opacity,
-            duration: Duration(seconds: 1),
-            child: Icon(Icons.add, size: 100, color: Colors.red),
+            duration: const Duration(seconds: 1),
+            child: const Icon(Icons.add, size: 100, color: Colors.red),
             onEnd: () {
               print('animated opacity end');
             },
@@ -68,7 +68,7 @@ class _MyOpacityWidgetState extends State<MyOpacityWidget> {
   Widget build(BuildContext context) {
     return AnimatedOpacity(
       opacity: widget._opacity,
-      duration: Duration(seconds: 1),
+      duration: const Duration(seconds: 1),
       child: Container(width: 100, height: 100, color: Colors.blue),
     );
   }

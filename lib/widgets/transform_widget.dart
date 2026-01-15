@@ -50,7 +50,7 @@ class _MyTransformWidgetState extends State<MyTransformWidget> {
                 ),
 
                 Transform.translate(
-                  offset: Offset(50, 100),
+                  offset: const Offset(50, 100),
                   child: Image.asset(
                     'assets/images/test.png',
                     width: 300,

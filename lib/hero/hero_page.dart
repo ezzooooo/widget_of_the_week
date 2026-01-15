@@ -12,7 +12,7 @@ class MyHeroPage extends StatelessWidget {
         child: GridView.builder(
           gridDelegate: const SliverGridDelegateWithFixedCrossAxisCount(
             crossAxisCount: 3,
-            childAspectRatio: 1.0,
+            childAspectRatio: 16 / 9,
             mainAxisSpacing: 10,
             crossAxisSpacing: 10,
           ),

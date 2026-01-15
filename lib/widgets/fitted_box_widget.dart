@@ -14,12 +14,12 @@ class MyFittedBoxWidget extends StatelessWidget {
               color: Colors.red,
               width: 200,
               height: 200,
-              child: MyCustomPaintWidget(),
+              child: const MyCustomPaintWidget(),
             ),
             Expanded(
               child: Container(
                 color: Colors.red,
-                child: Column(
+                child: const Column(
                   children: [
                     FittedBox(child: Text('aaasdjiofjsiojffaiafjoaifjio')),
                   ],
@@ -29,13 +29,13 @@ class MyFittedBoxWidget extends StatelessWidget {
             Expanded(
               child: Container(
                 color: Colors.blue,
-                child: Column(children: [Text('bbb')]),
+                child: const Column(children: [Text('bbb')]),
               ),
             ),
             Expanded(
               child: Container(
                 color: Colors.green,
-                child: Column(children: [Text('ccc')]),
+                child: const Column(children: [Text('ccc')]),
               ),
             ),
           ],

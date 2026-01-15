@@ -13,7 +13,7 @@ class MyToolTipWidget extends StatelessWidget {
             verticalOffset: -100,
             triggerMode: TooltipTriggerMode.longPress,
             textStyle: const TextStyle(fontSize: 30),
-            waitDuration: Duration(seconds: 1),
+            waitDuration: const Duration(seconds: 1),
             onTriggered: () {
               // Sound Play
               print('tooltip triggered');
@@ -24,7 +24,7 @@ class MyToolTipWidget extends StatelessWidget {
             onPressed: () {
               print('icon button pressed');
             },
-            icon: Icon(Icons.add),
+            icon: const Icon(Icons.add),
             tooltip: 'This is a Add Button',
           ),
         ],

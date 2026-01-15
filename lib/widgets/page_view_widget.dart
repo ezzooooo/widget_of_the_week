@@ -13,13 +13,13 @@ class _MyPageViewWidgetState extends State<MyPageViewWidget> {
   int _currentPage = 1;
 
   final List<Widget> _pages = [
-    MyFadeTransitionWidget(color: Colors.yellow),
-    MyFadeTransitionWidget(color: Colors.red),
-    MyFadeTransitionWidget(color: Colors.blue),
-    MyFadeTransitionWidget(color: Colors.green),
-    MyFadeTransitionWidget(color: Colors.yellow),
-    MyFadeTransitionWidget(color: Colors.red),
-    MyFadeTransitionWidget(color: Colors.blue),
+    const MyFadeTransitionWidget(color: Colors.yellow),
+    const MyFadeTransitionWidget(color: Colors.red),
+    const MyFadeTransitionWidget(color: Colors.blue),
+    const MyFadeTransitionWidget(color: Colors.green),
+    const MyFadeTransitionWidget(color: Colors.yellow),
+    const MyFadeTransitionWidget(color: Colors.red),
+    const MyFadeTransitionWidget(color: Colors.blue),
   ];
 
   @override

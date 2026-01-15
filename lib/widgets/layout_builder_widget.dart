@@ -88,12 +88,12 @@ class MyLayoutBuilderWidget extends StatelessWidget {
           print('constraints.maxHeight: ${constraints.maxHeight}');
 
           if (constraints.maxWidth < 600) {
-            return MobileLayout();
+            return const MobileLayout();
           }
           if (constraints.maxWidth < 1200) {
-            return TabletLayout();
+            return const TabletLayout();
           } else {
-            return DesktopLayout();
+            return const DesktopLayout();
           }
         },
       ),

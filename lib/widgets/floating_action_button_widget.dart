@@ -13,7 +13,7 @@ class _MyFloatingActionButtonWidgetState
   @override
   Widget build(BuildContext context) {
     return Scaffold(
-      appBar: AppBar(title: Text('My Floating Action Button Widget')),
+      appBar: AppBar(title: const Text('My Floating Action Button Widget')),
       floatingActionButton:
           // FloatingActionButton.extended(
           //   onPressed: () {},
@@ -28,13 +28,13 @@ class _MyFloatingActionButtonWidgetState
             focusColor: Colors.blue,
             hoverColor: Colors.green,
             splashColor: Colors.black,
-            child: Icon(Icons.add),
+            child: const Icon(Icons.add),
           ),
       // Row(
       //   mainAxisAlignment: MainAxisAlignment.end,
       //   children: [IconButton(onPressed: () {}, icon: Icon(Icons.add))],
       // ),
-      bottomNavigationBar: BottomAppBar(color: Colors.yellow),
+      bottomNavigationBar: const BottomAppBar(color: Colors.yellow),
       floatingActionButtonLocation: FloatingActionButtonLocation.endFloat,
     );
   }

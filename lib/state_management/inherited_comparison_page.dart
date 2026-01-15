@@ -1,7 +1,7 @@
 import 'package:flutter/material.dart';
 import 'package:widget_of_the_week/state_management/inherited_model_example.dart';
 import 'package:widget_of_the_week/state_management/inherited_widget_example.dart';
-import 'package:widget_of_the_week/state_management/provider_example.dart';
+// import 'package:widget_of_the_week/state_management/provider_example.dart';
 import 'package:widget_of_the_week/state_management/provider_real_code_explanation.dart';
 import 'package:widget_of_the_week/state_management/provider_select_explanation.dart';
 
@@ -57,22 +57,22 @@ class InheritedComparisonPage extends StatelessWidget {
                   },
                 ),
               ),
-              Card(
-                margin: const EdgeInsets.all(16),
-                child: ListTile(
-                  title: const Text('Provider 예시'),
-                  subtitle: const Text('context.watch vs context.select 비교'),
-                  trailing: const Icon(Icons.arrow_forward),
-                  onTap: () {
-                    Navigator.push(
-                      context,
-                      MaterialPageRoute(
-                        builder: (context) => const ProviderExample(),
-                      ),
-                    );
-                  },
-                ),
-              ),
+              // Card(
+              //   margin: const EdgeInsets.all(16),
+              //   child: ListTile(
+              //     title: const Text('Provider 예시'),
+              //     subtitle: const Text('context.watch vs context.select 비교'),
+              //     trailing: const Icon(Icons.arrow_forward),
+              //     onTap: () {
+              //       Navigator.push(
+              //         context,
+              //         MaterialPageRoute(
+              //           builder: (context) => const ProviderExample(),
+              //         ),
+              //       );
+              //     },
+              //   ),
+              // ),
               Card(
                 margin: const EdgeInsets.all(16),
                 child: ListTile(
@@ -129,7 +129,7 @@ class InheritedComparisonPage extends StatelessWidget {
                     Text('  - context.select: 값 비교 방식으로 선택적 rebuild'),
                     Text(
                       '    (InheritedModel과 유사하지만 구현 방식이 다름)',
-                      style: const TextStyle(fontSize: 12, color: Colors.grey),
+                      style: TextStyle(fontSize: 12, color: Colors.grey),
                     ),
                   ],
                 ),

@@ -1,0 +1,88 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!--
+  TechCheck 상품목록페이지 메타데이터
+  Figma URL: https://www.figma.com/design/4pbAVapAht4Tmmw7hhywKF/Tech-Check?node-id=28-86&m=dev
+-->
+<frame id="28:86" name="상품목록페이지&lt;list_page&gt;" x="-3974" y="-1140" width="375" height="812">
+  <!-- 첫 번째 상품 행 -->
+  <frame id="26:164" name="Frame 205" x="16" y="123" width="343" height="199">
+    <!-- 맥북 카드 -->
+    <frame id="26:156" name="Frame 11" x="0" y="0" width="165.5" height="199">
+      <frame id="26:157" name="Group 1" x="0" y="0" width="165.5" height="157">
+        <frame id="26:158" name="Frame 204" x="0" y="0" width="165.5" height="157" />
+      </frame>
+      <frame id="266:165" name="Frame 244" x="0" y="159" width="46" height="19">
+        <text id="26:162" name="맥북" x="0" y="0" width="28" height="19" />
+        <vector id="266:163" name="Vector" x="32" y="2.5" width="14" height="14" />
+      </frame>
+      <text id="26:163" name="800,000원" x="0" y="180" width="165.5" height="19" />
+    </frame>
+    <!-- 그래픽카드 카드 -->
+    <frame id="26:107" name="Frame 9" x="177.5" y="0" width="165.5" height="199">
+      <frame id="26:108" name="Group 1" x="0" y="0" width="165.5" height="157">
+        <frame id="26:155" name="Frame 204" x="0" y="0" width="165.5" height="157" />
+      </frame>
+      <text id="26:114" name="그래픽카드" x="0" y="159" width="165.5" height="19" />
+      <text id="26:115" name="1,600,000원" x="0" y="180" width="165.5" height="19" />
+    </frame>
+  </frame>
+  
+  <!-- 두 번째 상품 행 -->
+  <frame id="79:71" name="Frame 206" x="16" y="347" width="343" height="199">
+    <!-- 게이밍 컴퓨터 카드 -->
+    <frame id="79:72" name="Frame 11" x="0" y="0" width="165.5" height="199">
+      <frame id="79:73" name="Group 1" x="0" y="0" width="165.5" height="157">
+        <frame id="79:74" name="Frame 204" x="0" y="0" width="165.5" height="157" />
+      </frame>
+      <text id="79:77" name="게이밍 컴퓨터" x="0" y="159" width="165.5" height="19" />
+      <text id="79:78" name="1,350,000원" x="0" y="180" width="165.5" height="19" />
+    </frame>
+    <!-- 경복궁 카드 -->
+    <frame id="79:79" name="Frame 9" x="177.5" y="0" width="165.5" height="199">
+      <frame id="79:80" name="Group 1" x="0" y="0" width="165.5" height="157">
+        <frame id="79:81" name="Frame 204" x="0" y="0" width="165.5" height="157" />
+      </frame>
+      <text id="79:84" name="경복궁" x="0" y="159" width="165.5" height="19" />
+      <text id="79:85" name="10,000원" x="0" y="180" width="165.5" height="19" />
+    </frame>
+  </frame>
+  
+  <!-- 세 번째 상품 행 -->
+  <frame id="79:86" name="Frame 207" x="16" y="571" width="343" height="199">
+    <!-- 갤럭시폴드 카드 -->
+    <frame id="79:87" name="Frame 11" x="0" y="0" width="165.5" height="199">
+      <frame id="79:88" name="Group 1" x="0" y="0" width="165.5" height="157">
+        <frame id="79:89" name="Frame 204" x="0" y="0" width="165.5" height="157" />
+      </frame>
+      <frame id="87:81" name="Frame 222" x="0" y="159" width="165.5" height="19">
+        <text id="79:92" name="갤럭시폴드" x="0" y="0" width="70" height="19" />
+      </frame>
+      <text id="79:93" name="400,000원" x="0" y="180" width="165.5" height="19" />
+    </frame>
+    <!-- 램 카드 -->
+    <frame id="79:94" name="Frame 9" x="177.5" y="0" width="165.5" height="199">
+      <frame id="79:95" name="Group 1" x="0" y="0" width="165.5" height="157">
+        <frame id="79:96" name="Frame 204" x="0" y="0" width="165.5" height="157" />
+      </frame>
+      <text id="79:99" name="램" x="0" y="159" width="165.5" height="19" />
+      <text id="79:100" name="300,000원" x="0" y="180" width="165.5" height="19" />
+    </frame>
+  </frame>
+  
+  <!-- FAB 버튼 -->
+  <frame id="125:123" name="iconoir:plus-circle-solid" x="292" y="727" width="72" height="72" />
+  
+  <!-- Status Bar -->
+  <instance id="170:344" name="Status Bar - iPhone" x="-1" y="0" width="376" height="50" />
+  
+  <!-- 헤더/네비게이션 바 -->
+  <frame id="179:101" name="weui:back-filled" x="0" y="50" width="375" height="48">
+    <frame id="179:102" name="Group 26" x="12" y="13" width="151.6086883544922" height="22">
+      <frame id="179:103" name="_레이어_1" x="12.000000000000455" y="13.000051598995924" width="151.6086883544922" height="22" />
+    </frame>
+    <frame id="179:117" name="Frame 218" x="303" y="12" width="60" height="24">
+      <frame id="179:118" name="mdi:heart" x="0" y="0" width="24" height="24" />
+      <frame id="179:120" name="uil:cart" x="36" y="0" width="24" height="24" />
+    </frame>
+  </frame>
+</frame>

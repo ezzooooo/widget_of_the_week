@@ -72,7 +72,7 @@ class _MyStreamBuilderWidgetState extends State<MyStreamBuilderWidget> {
           streamSubscription?.pause();
           streamSubscription?.resume();
         },
-        child: Icon(Icons.stop),
+        child: const Icon(Icons.stop),
       ),
     );
   }
@@ -80,7 +80,7 @@ class _MyStreamBuilderWidgetState extends State<MyStreamBuilderWidget> {
 
 Stream<int> getStream() async* {
   for (int i = 0; i < 100000000; i++) {
-    await Future.delayed(Duration(microseconds: 1));
+    await Future.delayed(const Duration(microseconds: 1));
     yield i;
   }
 }

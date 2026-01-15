@@ -1,0 +1,394 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>반응형 테이블</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            --peach-light: #fff5eb;
+            --peach-medium: #ffecd2;
+            --peach-accent: #fcb69f;
+            --peach-warm: #ff9a76;
+            --peach-deep: #ff7043;
+            --text-dark: #4a3728;
+            --text-muted: #8b7355;
+            --shadow-soft: rgba(255, 150, 100, 0.15);
+            --shadow-medium: rgba(255, 120, 70, 0.2);
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        html, body {
+            height: 100%;
+        }
+
+        body {
+            font-family: 'Noto Sans KR', -apple-system, BlinkMacSystemFont, sans-serif;
+            min-height: 100vh;
+            padding: clamp(24px, 5vw, 80px);
+            padding-top: clamp(80px, 12vw, 150px);
+            background: #1a1a2e;
+            background-attachment: fixed;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            position: relative;
+        }
+
+        /* 상단 타원형 그라데이션 (LCK 스타일) */
+        .top-glow {
+            position: fixed;
+            top: 0;
+            left: 0;
+            right: 0;
+            height: 250px;
+            background: radial-gradient(
+                ellipse 80% 100% at 50% 0%,
+                rgba(255, 255, 255, 0.95) 0%,
+                rgba(230, 220, 255, 0.8) 15%,
+                rgba(180, 150, 255, 0.6) 30%,
+                rgba(139, 92, 246, 0.5) 45%,
+                rgba(124, 58, 237, 0.3) 60%,
+                rgba(109, 40, 217, 0.15) 75%,
+                transparent 100%
+            );
+            z-index: 1000;
+            pointer-events: none;
+        }
+
+        /* 상단 얇은 하이라이트 라인 */
+        .top-glow::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            height: 2px;
+            background: linear-gradient(90deg,
+                transparent 0%,
+                rgba(255, 255, 255, 0.3) 20%,
+                rgba(255, 255, 255, 0.8) 50%,
+                rgba(255, 255, 255, 0.3) 80%,
+                transparent 100%
+            );
+        }
+
+        .container {
+            width: 100%;
+            max-width: 1200px;
+            animation: fadeInUp 0.8s ease-out;
+        }
+
+        @keyframes fadeInUp {
+            from {
+                opacity: 0;
+                transform: translateY(30px);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+        h1 {
+            text-align: center;
+            color: #ffffff;
+            font-weight: 600;
+            font-size: clamp(1.5rem, 4vw, 2.5rem);
+            margin-bottom: clamp(20px, 4vw, 40px);
+            text-shadow: 0 2px 10px rgba(139, 92, 246, 0.5);
+            letter-spacing: -0.02em;
+        }
+
+        .table-wrapper {
+            background: rgba(255, 255, 255, 0.85);
+            backdrop-filter: blur(10px);
+            -webkit-backdrop-filter: blur(10px);
+            border-radius: 20px;
+            box-shadow: 
+                0 10px 40px var(--shadow-medium),
+                0 0 0 1px rgba(255, 255, 255, 0.5) inset;
+            overflow: hidden;
+            overflow-x: auto;
+            -webkit-overflow-scrolling: touch;
+        }
+
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            min-width: 600px;
+        }
+
+        thead {
+            background: linear-gradient(135deg, var(--peach-warm) 0%, var(--peach-deep) 100%);
+        }
+
+        th {
+            color: white;
+            font-weight: 500;
+            padding: clamp(14px, 2.5vw, 20px) clamp(12px, 2vw, 24px);
+            text-align: left;
+            font-size: clamp(0.85rem, 1.5vw, 1rem);
+            text-transform: uppercase;
+            letter-spacing: 0.05em;
+            white-space: nowrap;
+        }
+
+        th:first-child {
+            border-radius: 20px 0 0 0;
+        }
+
+        th:last-child {
+            border-radius: 0 20px 0 0;
+        }
+
+        tbody tr {
+            transition: all 0.3s ease;
+            border-bottom: 1px solid rgba(252, 182, 159, 0.2);
+        }
+
+        tbody tr:last-child {
+            border-bottom: none;
+        }
+
+        tbody tr:hover {
+            background: linear-gradient(90deg, rgba(255, 154, 118, 0.08) 0%, rgba(252, 182, 159, 0.15) 50%, rgba(255, 154, 118, 0.08) 100%);
+            transform: scale(1.01);
+        }
+
+        td {
+            padding: clamp(12px, 2vw, 18px) clamp(12px, 2vw, 24px);
+            color: var(--text-dark);
+            font-size: clamp(0.8rem, 1.4vw, 0.95rem);
+            font-weight: 400;
+            vertical-align: middle;
+        }
+
+        .badge {
+            display: inline-block;
+            padding: 4px 12px;
+            border-radius: 20px;
+            font-size: 0.75rem;
+            font-weight: 500;
+        }
+
+        .badge-active {
+            background: linear-gradient(135deg, #a8e063 0%, #56ab2f 100%);
+            color: white;
+        }
+
+        .badge-pending {
+            background: linear-gradient(135deg, #ffecd2 0%, #fcb69f 100%);
+            color: var(--text-dark);
+        }
+
+        .badge-inactive {
+            background: linear-gradient(135deg, #e0e0e0 0%, #bdbdbd 100%);
+            color: #616161;
+        }
+
+        .avatar {
+            width: 36px;
+            height: 36px;
+            border-radius: 50%;
+            background: linear-gradient(135deg, var(--peach-accent) 0%, var(--peach-warm) 100%);
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            color: white;
+            font-weight: 600;
+            font-size: 0.85rem;
+            margin-right: 12px;
+            vertical-align: middle;
+            box-shadow: 0 2px 8px var(--shadow-soft);
+        }
+
+        .user-cell {
+            display: flex;
+            align-items: center;
+        }
+
+        /* 반응형 디자인 */
+        @media (max-width: 768px) {
+            .table-wrapper {
+                border-radius: 16px;
+            }
+
+            th, td {
+                padding: 12px 10px;
+            }
+
+            .avatar {
+                width: 32px;
+                height: 32px;
+                font-size: 0.75rem;
+                margin-right: 8px;
+            }
+
+            .user-name {
+                font-size: 0.85rem;
+            }
+        }
+
+        @media (max-width: 480px) {
+            body {
+                padding: 16px;
+            }
+
+            .table-wrapper {
+                border-radius: 12px;
+                margin: 0 -8px;
+            }
+
+            h1 {
+                margin-bottom: 16px;
+            }
+        }
+
+        /* 스크롤바 스타일링 */
+        .table-wrapper::-webkit-scrollbar {
+            height: 8px;
+        }
+
+        .table-wrapper::-webkit-scrollbar-track {
+            background: rgba(252, 182, 159, 0.2);
+            border-radius: 4px;
+        }
+
+        .table-wrapper::-webkit-scrollbar-thumb {
+            background: linear-gradient(90deg, var(--peach-accent), var(--peach-warm));
+            border-radius: 4px;
+        }
+
+        .table-wrapper::-webkit-scrollbar-thumb:hover {
+            background: linear-gradient(90deg, var(--peach-warm), var(--peach-deep));
+        }
+
+        /* 푸터 */
+        .footer {
+            margin-top: clamp(20px, 4vw, 40px);
+            text-align: center;
+            color: rgba(255, 255, 255, 0.6);
+            font-size: 0.85rem;
+        }
+    </style>
+</head>
+<body>
+    <!-- 상단 보라색 라인과 글로우 -->
+    <div class="top-glow"></div>
+    
+    <div class="container">
+        <h1>🍑 팀 멤버 현황</h1>
+        <div class="table-wrapper">
+            <table>
+                <thead>
+                    <tr>
+                        <th>멤버</th>
+                        <th>이메일</th>
+                        <th>직책</th>
+                        <th>부서</th>
+                        <th>상태</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>
+                            <div class="user-cell">
+                                <span class="avatar">김</span>
+                                <span class="user-name">김민지</span>
+                            </div>
+                        </td>
+                        <td>minji.kim@example.com</td>
+                        <td>시니어 개발자</td>
+                        <td>프론트엔드</td>
+                        <td><span class="badge badge-active">활성</span></td>
+                    </tr>
+                    <tr>
+                        <td>
+                            <div class="user-cell">
+                                <span class="avatar">이</span>
+                                <span class="user-name">이준호</span>
+                            </div>
+                        </td>
+                        <td>junho.lee@example.com</td>
+                        <td>프로젝트 매니저</td>
+                        <td>기획팀</td>
+                        <td><span class="badge badge-active">활성</span></td>
+                    </tr>
+                    <tr>
+                        <td>
+                            <div class="user-cell">
+                                <span class="avatar">박</span>
+                                <span class="user-name">박서연</span>
+                            </div>
+                        </td>
+                        <td>seoyeon.park@example.com</td>
+                        <td>UX 디자이너</td>
+                        <td>디자인팀</td>
+                        <td><span class="badge badge-pending">대기중</span></td>
+                    </tr>
+                    <tr>
+                        <td>
+                            <div class="user-cell">
+                                <span class="avatar">최</span>
+                                <span class="user-name">최현우</span>
+                            </div>
+                        </td>
+                        <td>hyunwoo.choi@example.com</td>
+                        <td>백엔드 개발자</td>
+                        <td>백엔드</td>
+                        <td><span class="badge badge-active">활성</span></td>
+                    </tr>
+                    <tr>
+                        <td>
+                            <div class="user-cell">
+                                <span class="avatar">정</span>
+                                <span class="user-name">정다은</span>
+                            </div>
+                        </td>
+                        <td>daeun.jung@example.com</td>
+                        <td>데이터 분석가</td>
+                        <td>데이터팀</td>
+                        <td><span class="badge badge-inactive">비활성</span></td>
+                    </tr>
+                    <tr>
+                        <td>
+                            <div class="user-cell">
+                                <span class="avatar">강</span>
+                                <span class="user-name">강지훈</span>
+                            </div>
+                        </td>
+                        <td>jihoon.kang@example.com</td>
+                        <td>DevOps 엔지니어</td>
+                        <td>인프라</td>
+                        <td><span class="badge badge-active">활성</span></td>
+                    </tr>
+                    <tr>
+                        <td>
+                            <div class="user-cell">
+                                <span class="avatar">윤</span>
+                                <span class="user-name">윤소희</span>
+                            </div>
+                        </td>
+                        <td>sohee.yoon@example.com</td>
+                        <td>마케팅 매니저</td>
+                        <td>마케팅</td>
+                        <td><span class="badge badge-pending">대기중</span></td>
+                    </tr>
+                </tbody>
+            </table>
+        </div>
+        <p class="footer">마지막 업데이트: 2026년 1월 6일</p>
+    </div>
+</body>
+</html>
+
